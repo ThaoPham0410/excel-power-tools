@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; background: #0f1623; }
+.page { font-family: 'Montserrat', sans-serif; background: #0f1623; padding: 2.5rem 3rem; min-height: 100vh; }
+.slide-title { color: #fff; font-size: 22px; font-weight: 700; text-align: center; margin-bottom: 1.25rem; letter-spacing: -0.01em; line-height: 1.4; }
+.divider { border: none; border-top: 1px dashed #1e2d45; margin: 0 0 1rem; }
+.level-badge { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 12px; border-radius: 20px; display: inline-block; margin-bottom: 6px; background: #2a2060; color: #a89cf7; border: 0.5px solid #7f77dd; }
+.level-name { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 3px; }
+.level-sub { font-size: 12px; font-weight: 400; margin-bottom: 14px; color: #a89cf7; }
+.arrow-flow { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+.flow-step { font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 20px; background: #1a1640; color: #a89cf7; }
+.flow-arrow { color: #2a3a55; font-size: 12px; }
+.card { background: #f8f9fa; border-radius: 10px; padding: 16px 18px; border: 0.5px solid #e2e8f0; }
+.card-header { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.card-num { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; background: #ede9fe; color: #4c1d95; }
+.card-num-gold { background: #fef3c7; color: #92400e; }
+.card-title { font-size: 12px; font-weight: 700; color: #1e293b; line-height: 1.4; }
+.card-title-sub { font-size: 12px; font-weight: 600; color: #475569; line-height: 1.4; }
+.card-items { list-style: none; }
+.card-items li { font-size: 12px; font-weight: 400; color: #334155; padding: 2.5px 0 2.5px 16px; position: relative; line-height: 1.55; }
+.card-items li::before { content: '·'; position: absolute; left: 0; color: #334155; font-weight: 700; font-size: 20px; line-height: 1.05; }
+.card-items .sub { padding-left: 26px; font-size: 11.5px; color: #64748b; }
+.card-items .sub::before { content: '○'; font-size: 9px; left: 14px; color: #94a3b8; font-weight: 400; line-height: 1.8; }
+.card-full { margin-bottom: 12px; }
+.cards-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.output-box { border-radius: 10px; padding: 14px 18px; margin-top: 14px; display: flex; gap: 14px; align-items: flex-start; background: #170f3a; border: 0.5px solid #4a3a90; }
+.output-icon { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; background: #2a2060; }
+.output-label { font-size: 9.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; color: #a89cf7; }
+.output-title { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 4px; line-height: 1.4; }
+.output-desc { font-size: 11.5px; font-weight: 400; color: #94a3b8; line-height: 1.6; }
+.tag-cap { display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 7px; border-radius: 20px; margin-left: 5px; vertical-align: middle; background: #fef3c7; color: #92400e; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="slide-title">Lộ trình đào tạo khóa học Excel Power Tools Mastery</div>
+  <div class="divider"></div>
+  <div class="level-badge">Level 2 · Advanced</div>
+  <div class="level-name">Full Control Reporting</div>
+  <div class="level-sub">Làm chủ dữ liệu phức tạp — báo cáo linh hoạt, không giới hạn layout</div>
+  <div class="arrow-flow">
+    <span class="flow-step">3. PQ Advance</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-step">4. Cube Functions</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-step">5. Final Project</span>
+  </div>
+  <div class="card card-full">
+    <div class="card-header">
+      <div class="card-num">3</div>
+      <div>
+        <div class="card-title">Power Query Advance</div>
+        <div class="card-title-sub">(Beyond the UI)</div>
+      </div>
+    </div>
+    <ul class="card-items">
+      <li>Giới thiệu về M Language và vai trò trong xử lý & làm sạch dữ liệu</li>
+      <li>Working With Nested Structures</li>
+      <li class="sub">Understanding Drill Down</li>
+      <li class="sub">Text Transformation Functions</li>
+      <li class="sub">IF/THEN Statements</li>
+      <li class="sub">List, Records & Table</li>
+      <li class="sub">Useful M functions</li>
+      <li>Parameter & Custom Functions</li>
+      <li>Thực hành tổng hợp dữ liệu với nhiều trường hợp khác nhau từ cơ bản đến nâng cao:</li>
+      <li class="sub">Kết hợp linh hoạt dữ liệu từ nhiều Worksheets, nhiều file Excel</li>
+      <li class="sub">Kết hợp dữ liệu không đồng nhất — dòng trống, cột trống, cấu trúc thay đổi</li>
+      <li>Ứng dụng Power Query để tự động hóa báo cáo: PnL Reports, Top Products, Aging Reports</li>
+    </ul>
+  </div>
+  <div class="cards-2col">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-num">4</div>
+        <div class="card-title">Cube Functions</div>
+      </div>
+      <ul class="card-items">
+        <li>Giới thiệu CUBE functions và ý nghĩa từng hàm</li>
+        <li>Ứng dụng trong dynamic reports</li>
+        <li>Xây dựng báo cáo linh hoạt theo layout tự chọn, tự động cập nhật</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div class="card-num card-num-gold">5</div>
+        <div class="card-title">Final Project <span class="tag-cap">Capstone</span></div>
+      </div>
+      <ul class="card-items">
+        <li>Kết hợp toàn bộ quy trình: Power Query → Power Pivot → DAX → Cube Functions + Custom Charts</li>
+        <li>Xây dựng báo cáo Actual vs Budget tự động hoàn chỉnh</li>
+        <li>Xây dựng Dashboard trực quan, linh hoạt</li>
+      </ul>
+    </div>
+  </div>
+  <div class="output-box">
+    <div class="output-icon">🗂️</div>
+    <div>
+      <div class="output-label">Đầu ra Level 2</div>
+      <div class="output-title">Actual vs Budget Dashboard — layout tự do, không giới hạn bởi PivotTable</div>
+      <div class="output-desc">Template báo cáo linh hoạt hoàn toàn về cấu trúc · Dashboard tương tác · Tự động cập nhật khi data thay đổi hoặc mở rộng</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

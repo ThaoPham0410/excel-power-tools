@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: #0f1623; }
+.page { font-family: 'Montserrat', sans-serif; background: #0f1623; padding: 2.5rem 3rem; min-height: 100vh; }
+.slide-title { color: #fff; font-size: 22px; font-weight: 700; text-align: center; margin-bottom: 1.25rem; letter-spacing: -0.01em; line-height: 1.4; }
+.divider { border: none; border-top: 1px dashed #1e2d45; margin: 0 0 1rem; }
+.level-badge { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 12px; border-radius: 20px; display: inline-block; margin-bottom: 6px; background: #1a4a3a; color: #4fc3a1; border: 0.5px solid #4fc3a1; }
+.level-name { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 3px; }
+.level-sub { font-size: 12px; font-weight: 400; margin-bottom: 14px; color: #4fc3a1; }
+.arrow-flow { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+.flow-step { font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 20px; background: #1a3a2a; color: #4fc3a1; }
+.flow-arrow { color: #2a3a55; font-size: 12px; }
+.cards-grid { display: grid; gap: 12px; grid-template-columns: 3fr 2fr; }
+.card { background: #f8f9fa; border-radius: 10px; padding: 16px 18px; border: 0.5px solid #e2e8f0; }
+.card-header { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.card-num { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; background: #d1fae5; color: #065f46; }
+.card-title { font-size: 12px; font-weight: 700; color: #1e293b; line-height: 1.4; }
+.card-items { list-style: none; }
+.card-items li { font-size: 12px; font-weight: 400; color: #334155; padding: 2.5px 0 2.5px 16px; position: relative; line-height: 1.55; }
+.card-items li::before { content: '·'; position: absolute; left: 0; color: #334155; font-weight: 700; font-size: 20px; line-height: 1.05; }
+.output-box { border-radius: 10px; padding: 14px 18px; margin-top: 14px; display: flex; gap: 14px; align-items: flex-start; background: #0f2a20; border: 0.5px solid #2a6a50; }
+.output-icon { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; background: #1a4a3a; }
+.output-label { font-size: 9.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; color: #4fc3a1; }
+.output-title { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 4px; line-height: 1.4; }
+.output-desc { font-size: 11.5px; font-weight: 400; color: #94a3b8; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="slide-title">Lộ trình đào tạo khóa học Excel Power Tools Mastery</div>
+  <div class="divider"></div>
+  <div class="level-badge">Level 1 · Foundation</div>
+  <div class="level-name">Data to Automated Report</div>
+  <div class="level-sub">Từ dữ liệu thô → báo cáo cập nhật tự động</div>
+  <div class="arrow-flow">
+    <span class="flow-step">1. Power Query Fundamental</span>
+    <span class="flow-arrow">→</span>
+    <span class="flow-step">2. Power Pivot & DAX</span>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-num">1</div>
+        <div class="card-title">Power Query Fundamental (with UI)</div>
+      </div>
+      <ul class="card-items">
+        <li>Power Query là gì và vai trò trong phân tích dữ liệu</li>
+        <li>Làm quen với giao diện Power Query Editor</li>
+        <li>Các loại kết nối dữ liệu - Type of Connectors</li>
+        <li>Làm quen kiểu dữ liệu (Data types) trong Power Query</li>
+        <li>Get Data (Extract): Import dữ liệu từ Excel, CSV, PDF, Folder</li>
+        <li>Basic Table transformations (Text, Numerical, Date & Time)</li>
+        <li>Pivot, Unpivot & Group by</li>
+        <li>Merge Queries, Join Kinds, Append Queries và ứng dụng thực tế</li>
+        <li>Duplicate vs Reference Queries</li>
+        <li>Output Data (Load To): Table, PivotTable, Data Model</li>
+        <li>Bài tập thực tế ứng dụng Power Query trong xử lý dữ liệu</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div class="card-num">2</div>
+        <div class="card-title">Model the Data with Power Pivot & DAX</div>
+      </div>
+      <ul class="card-items">
+        <li>Data Model & Relationships: Fact Tables, Dimension Tables, Primary Keys, Foreign Keys</li>
+        <li>Power Pivot là gì và sự khác biệt với PivotTable thông thường</li>
+        <li>DAX — Calculated Columns và Measures</li>
+        <li>DAX Functions: SUM, CALCULATE, SUMX,…</li>
+      </ul>
+    </div>
+  </div>
+  <div class="output-box">
+    <div class="output-icon">📊</div>
+    <div>
+      <div class="output-label">Đầu ra Level 1</div>
+      <div class="output-title">Sales Summary Report tự động</div>
+      <div class="output-desc">Báo cáo tổng hợp doanh số tự động cập nhật khi dữ liệu thay đổi — không cần xử lý thủ công</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
